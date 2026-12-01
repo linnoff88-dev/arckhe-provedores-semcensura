@@ -1,8 +1,8 @@
 ï»¿# provedores-semcensura
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -33,7 +33,7 @@ Nada aqui foi testado com conta ou chave: os fatos vêÂªm das pêÂ¡ginas
 
 Legenda: ê°Å¸Â§Â  sessêÂ£o com o Nei êÂ· ê¢Å¡â¢ê¯Â¸Â script êÂ· ê°Å¸Â¤â `claude -p` / agente
 
-1. ê°Å¸Â§Â  **Pesquisa** das pêÂ¡ginas pêÂºblicas dos provedores (sêÂ³ leitura, sem conta nem API) ê¢â â `~/projetos/output/provedores-semcensura/PESQUISA.md`, com o que nêÂ£o foi confirmado.
+1. ê°Å¸Â§Â  **Pesquisa** das pêÂ¡ginas pêÂºblicas dos provedores (sêÂ³ leitura, sem conta nem API) ê¢â â `~/projetos/output/arckhe-provedores-semcensura/PESQUISA.md`, com o que nêÂ£o foi confirmado.
 2. ê¢Å¡â¢ê¯Â¸Â **Capa** do catêÂ¡logo + arte crua da hero: `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Provedores de IA sem censura" --cat "IA" --save-raw guia/assets/hero.png --gerador auto` ê¢â â `capa/capa.png`.
 3. ê¢Å¡â¢ê¯Â¸Â **Banners** (Codex image_gen pela assinatura), 2 estilos êâ 3 idiomas: `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . --title "IA SEM CENSURA" --destaque "CENSURA" ...` (`--estilo grade --saida banner-grade`, `--lang en|es --saida banner-en|banner-es`...). Conferir o texto desenhado.
 4. ê°Å¸Â§Â  **Guia PT** em `guia/index.html` (skill `projetos-landing-guia`), sêÂ³ com fatos da pesquisa.
@@ -54,6 +54,6 @@ ConteêÂºdo aberto do [ARCKHÉ AI](https://ARCKHÉ AI). Use com responsabili
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

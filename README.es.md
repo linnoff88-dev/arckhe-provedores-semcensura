@@ -27,7 +27,7 @@ Nada de esto se probó con una cuenta o clave: los datos provienen de las págin
 
 Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p` / agente
 
-1. 🧠 **Investigación** de las páginas públicas de los proveedores (solo lectura, sin cuenta ni API) → `~/projetos/output/provedores-semcensura/PESQUISA.md`, con lo que no se confirmó.
+1. 🧠 **Investigación** de las páginas públicas de los proveedores (solo lectura, sin cuenta ni API) → `~/projetos/output/arckhe-provedores-semcensura/PESQUISA.md`, con lo que no se confirmó.
 2. ⚙️ **Portada** del catálogo + arte crudo de la hero: `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Provedores de IA sem censura" --cat "IA" --save-raw guia/assets/hero.png --gerador auto` → `capa/capa.png`.
 3. ⚙️ **Banners** (Codex image_gen mediante la suscripción), 2 estilos × 3 idiomas: `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . --title "IA SEM CENSURA" --destaque "CENSURA" ...` (`--estilo grade --saida banner-grade`, `--lang en|es --saida banner-en|banner-es`...). Revisar el texto dibujado.
 4. 🧠 **Guía en PT** en `guia/index.html` (skill `projetos-landing-guia`), solo con datos de la investigación.

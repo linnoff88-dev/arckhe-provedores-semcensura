@@ -27,7 +27,7 @@ Nothing here was tested with an account or API key: the information comes from t
 
 Legend: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p` / agent
 
-1. 🧠 **Research** the providers’ public pages (read-only, no account or API) → `~/projetos/output/provedores-semcensura/PESQUISA.md`, including anything that couldn’t be confirmed.
+1. 🧠 **Research** the providers’ public pages (read-only, no account or API) → `~/projetos/output/arckhe-provedores-semcensura/PESQUISA.md`, including anything that couldn’t be confirmed.
 2. ⚙️ **Cover** for the catalog + raw hero artwork: `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Provedores de IA sem censura" --cat "IA" --save-raw guia/assets/hero.png --gerador auto` → `capa/capa.png`.
 3. ⚙️ **Banners** (Codex image_gen via subscription), 2 styles × 3 languages: `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . --title "IA SEM CENSURA" --destaque "CENSURA" ...` (`--estilo grade --saida banner-grade`, `--lang en|es --saida banner-en|banner-es`...). Check the text in the image.
 4. 🧠 **PT guide** in `guia/index.html` (skill `projetos-landing-guia`), using only facts from the research.
