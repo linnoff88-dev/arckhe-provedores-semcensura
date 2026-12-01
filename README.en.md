@@ -1,6 +1,6 @@
 # provedores-semcensura
 
-[![Uncensored AI: where to use it, what it costs, and what to check](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Uncensored AI: where to use it, what it costs, and what to check](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This guide shows where to find “uncensored” AI models, meaning versions that
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/**
 
 ## What’s in the guide
 
@@ -38,8 +38,8 @@ Legend: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p` / agent
 
 ## Related on ARCKHÉ
 
-- [Private AI in 3 tiers](https://linnoff88-dev.github.io/arckhe-/guia/en/)
-- [Defensive uncensored AI](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+- [Private AI in 3 tiers](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/)
+- [Defensive uncensored AI](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/)
 
 ---
 

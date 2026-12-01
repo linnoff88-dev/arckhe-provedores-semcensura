@@ -1,59 +1,46 @@
-ï»¿# provedores-semcensura
+# provedores-semcensura
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![IA sem censura: onde usar, quanto custa e o que conferir](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/)
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![IA sem censura: onde usar, quanto custa e o que conferir](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+## O que é
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+Este guia mostra onde encontrar modelos de IA “sem censura”, ou seja, versões que não recusam pedidos. Serve para quem testa a segurança do próprio sistema, pesquisa ou só quer um assistente que não trave em assunto delicado. Você vê numa tabela os provedores por API, por chat, por GPU alugada e no seu próprio computador, com preço, privacidade declarada e se pedem identidade. Para usar, basta ler; os exemplos pedem uma conta no provedor escolhido ou o Ollama instalado.
 
-## O que êÂ©
+## 📖 Guia de uso
 
-Este guia mostra onde encontrar modelos de IA ê¢â¬Åsem censuraê¢â¬Â, ou seja, versêÂµes que nêÂ£o recusam pedidos. Serve para quem testa a seguranêÂ§a do prêÂ³prio sistema, pesquisa ou sêÂ³ quer um assistente que nêÂ£o trave em assunto delicado. VocêÂª vêÂª numa tabela os provedores por API, por chat, por GPU alugada e no seu prêÂ³prio computador, com preêÂ§o, privacidade declarada e se pedem identidade. Para usar, basta ler; os exemplos pedem uma conta no provedor escolhido ou o Ollama instalado.
-
-## ê°Å¸ââ Guia de uso
-
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/**
 
 ## O que tem no guia
 
-- DiferenêÂ§a entre **uncensored** (fine-tune, tipo Dolphin), **abliterated** (remove a ê¢â¬ÅdireêÂ§êÂ£o de recusaê¢â¬Â dos pesos, sem treinar) e **jailbroken** (prompt que engana as regras), e o que se perde sem a trava.
+- Diferença entre **uncensored** (fine-tune, tipo Dolphin), **abliterated** (remove a “direção de recusa” dos pesos, sem treinar) e **jailbroken** (prompt que engana as regras), e o que se perde sem a trava.
 - Como achar esses modelos no Hugging Face.
-- Tabela comparativa: Venice, abliteration.ai, orcarouter (Ollama), OpenRouter, Featherless, RunPod e local com Ollama ê¢â¬â tipo, modelos, preêÂ§o (conferido em 09/11/2026), identidade, privacidade declarada, compatibilidade OpenAI.
-- ê¢â¬ÅQual escolherê¢â¬Â por situaêÂ§êÂ£o.
-- Passo a passo: Venice pela API compatêÂ­vel com OpenAI, modelo local com Ollama, e ligar num harness de agente.
-- Para onde vêÂ£o os seus dados e uso responsêÂ¡vel.
+- Tabela comparativa: Venice, abliteration.ai, orcarouter (Ollama), OpenRouter, Featherless, RunPod e local com Ollama — tipo, modelos, preço (conferido em 09/11/2026), identidade, privacidade declarada, compatibilidade OpenAI.
+- “Qual escolher” por situação.
+- Passo a passo: Venice pela API compatível com OpenAI, modelo local com Ollama, e ligar num harness de agente.
+- Para onde vão os seus dados e uso responsável.
 
-Nada aqui foi testado com conta ou chave: os fatos vêÂªm das pêÂ¡ginas pêÂºblicas dos provedores; o que nêÂ£o deu para confirmar aparece como ê¢â¬ÅnêÂ£o confirmadoê¢â¬Â.
+Nada aqui foi testado com conta ou chave: os fatos vêm das páginas públicas dos provedores; o que não deu para confirmar aparece como “não confirmado”.
 
-## O processo, do inêÂ­cio ao fim
+## O processo, do início ao fim
 
-Legenda: ê°Å¸Â§Â  sessêÂ£o com o Nei êÂ· ê¢Å¡â¢ê¯Â¸Â script êÂ· ê°Å¸Â¤â `claude -p` / agente
+Legenda: 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p` / agente
 
-1. ê°Å¸Â§Â  **Pesquisa** das pêÂ¡ginas pêÂºblicas dos provedores (sêÂ³ leitura, sem conta nem API) ê¢â â `~/projetos/output/arckhe-provedores-semcensura/PESQUISA.md`, com o que nêÂ£o foi confirmado.
-2. ê¢Å¡â¢ê¯Â¸Â **Capa** do catêÂ¡logo + arte crua da hero: `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Provedores de IA sem censura" --cat "IA" --save-raw guia/assets/hero.png --gerador auto` ê¢â â `capa/capa.png`.
-3. ê¢Å¡â¢ê¯Â¸Â **Banners** (Codex image_gen pela assinatura), 2 estilos êâ 3 idiomas: `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . --title "IA SEM CENSURA" --destaque "CENSURA" ...` (`--estilo grade --saida banner-grade`, `--lang en|es --saida banner-en|banner-es`...). Conferir o texto desenhado.
-4. ê°Å¸Â§Â  **Guia PT** em `guia/index.html` (skill `projetos-landing-guia`), sêÂ³ com fatos da pesquisa.
-5. ê°Å¸Â¤â **TraduêÂ§êÂ£o** EN/ES pelo tradutor central: `ARCKHÉ-traduz -o out-en.html < prompt-en.txt` ê¢â â `guia/en/index.html` e `guia/es/index.html`.
-6. ê°Å¸Â¤â **RevisêÂ£o independente** por outro agente (persona de quem nunca viu o projeto).
-7. ê¢Å¡â¢ê¯Â¸Â **Publicar**: `git push` ê¢â â GitHub Actions (`.github/workflows/pages.yml`) publica no Pages; conferir 200 em `/guia/`, `/guia/en/`, `/guia/es/`.
-8. ê°Å¸Â§Â  **Atualizar preêÂ§os**: refazer o passo 1 e trocar a data ê¢â¬Åconferido emê¢â¬Â no guia e nos READMEs.
+1. 🧠 **Pesquisa** das páginas públicas dos provedores (só leitura, sem conta nem API) → `~/projetos/output/arckhe-provedores-semcensura/PESQUISA.md`, com o que não foi confirmado.
+2. ⚙️ **Capa** do catálogo + arte crua da hero: `node ~/.claude/skills/capa-arckhe/assets/gerar-capa.cjs --repo . --title "Provedores de IA sem censura" --cat "IA" --save-raw guia/assets/hero.png --gerador auto` → `capa/capa.png`.
+3. ⚙️ **Banners** (Codex image_gen pela assinatura), 2 estilos × 3 idiomas: `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . --title "IA SEM CENSURA" --destaque "CENSURA" ...` (`--estilo grade --saida banner-grade`, `--lang en|es --saida banner-en|banner-es`...). Conferir o texto desenhado.
+4. 🧠 **Guia PT** em `guia/index.html` (skill `projetos-landing-guia`), só com fatos da pesquisa.
+5. 🤖 **Tradução** EN/ES pelo tradutor central: `arckhe-traduz -o out-en.html < prompt-en.txt` → `guia/en/index.html` e `guia/es/index.html`.
+6. 🤖 **Revisão independente** por outro agente (persona de quem nunca viu o projeto).
+7. ⚙️ **Publicar**: `git push` → GitHub Actions (`.github/workflows/pages.yml`) publica no Pages; conferir 200 em `/guia/`, `/guia/en/`, `/guia/es/`.
+8. 🧠 **Atualizar preços**: refazer o passo 1 e trocar a data “conferido em” no guia e nos READMEs.
 
-## Relacionados no ARCKHÉ
+## Relacionados no ARCKHÉ AI
 
-- [IA privada em 3 nêÂ­veis](https://linnoff88-dev.github.io/arckhe-/guia/)
-- [IA sem censura defensiva](https://linnoff88-dev.github.io/arckhe-/guia/)
-
----
-
-ConteêÂºdo aberto do [ARCKHÉ AI](https://ARCKHÉ AI). Use com responsabilidade: tirar a trava do modelo nêÂ£o tira a lei.
+- [IA privada em 3 níveis](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/)
+- [IA sem censura defensiva](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/)
 
 ---
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-provedores-semcensura). Use com responsabilidade: tirar a trava do modelo não tira a lei.

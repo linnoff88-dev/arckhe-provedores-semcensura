@@ -1,6 +1,6 @@
 # provedores-semcensura
 
-[![IA sin censura: dónde usarla, cuánto cuesta y qué revisar](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![IA sin censura: dónde usarla, cuánto cuesta y qué revisar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Esta guía muestra dónde encontrar modelos de IA “sin censura”, es decir, v
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/**
 
 ## Qué incluye la guía
 
@@ -38,8 +38,8 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p` / agente
 
 ## Relacionados en ARCKHÉ
 
-- [IA privada en 3 niveles](https://linnoff88-dev.github.io/arckhe-/guia/es/)
-- [IA sin censura defensiva](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+- [IA privada en 3 niveles](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/)
+- [IA sin censura defensiva](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/)
 
 ---
 

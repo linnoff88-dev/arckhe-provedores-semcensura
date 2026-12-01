@@ -1,40 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Uncensored AI Providers — where to use unfiltered AI, how much it costs, and what to check</title>
 <meta name="description" content="ARCKHÉ guide to uncensored AI providers: uncensored and abliterated models via API, chat, rented GPU, or your own computer. Comparison table with prices checked on Nov 9, 2026, stated privacy practices, and step-by-step instructions.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --bad:#f87171; --warnbg:rgba(250,204,21,.08);
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --bad:#b91c1c; --warnbg:#FEF9C3;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bad:#b91c1c; --warnbg:#6C67BD;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
-  body.light a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light pre .k{color:#aa85b1}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
+  body.light a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   body.light nav a,body.light .btn{text-decoration:none}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   body.light .btn.ghost{background:transparent;color:var(--txt)}
-  body.light .step .b{background:#FACC15}
-  body.light .warn{border-left-color:#EAB308}
+  body.light .step .b{background:#6C67BD}
+  body.light .warn{border-left-color:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -61,7 +62,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1020px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -97,7 +98,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:30px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .step ul{color:var(--mut);margin:.2em 0 .8em;padding-left:1.2em}
@@ -172,7 +173,7 @@
     <a class="sec" href="#dados">Your data</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/provedores-semcensura" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-provedores-semcensura" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -188,7 +189,7 @@
         <a class="btn ghost" href="#guia">Start the step-by-step guide</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Uncensored AI banner: where to use it, how much it costs, and what to check"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Uncensored AI banner: where to use it, how much it costs, and what to check"></figure>
   </div>
 </header>
 
@@ -211,7 +212,7 @@
   <span class="chip">What it is</span>
   <h2>Three ways to remove the guardrails, and the cost of each</h2>
   <p class="sub">A standard model learns to refuse certain requests. Publishers of “uncensored” versions remove that refusal in different ways, and each approach changes what you get.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner showing provider types: ready-to-use API, router, rented GPU, local with Ollama, Hugging Face, and privacy" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner showing provider types: ready-to-use API, router, rented GPU, local with Ollama, Hugging Face, and privacy" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3><svg width="22" height="22"><use href="#i-sliders"/></svg>Uncensored (fine-tune)</h3><p>The model is trained again with examples that do not include refusals. The Dolphin family is one example. Training costs money, but the results tend to be more stable. This description of Dolphin is general knowledge in the field; check each version’s model card.</p></div>
     <div class="card"><h3><svg width="22" height="22"><use href="#i-scissors"/></svg>Abliterated</h3><p>No retraining is involved. The technique finds the “refusal direction” in the weights (a single direction in the model’s activations, according to the Arditi et al. 2024 paper) and removes it through orthogonalization. It is fast and cheap, which is why hundreds of versions exist.</p></div>
@@ -343,7 +344,7 @@ print(r.choices[0].message.content)</pre>
 <span class="c"># the same model through Ollama’s local API (Ollama must be running;</span>
 <span class="c"># if you get a connection error, run "ollama serve" in another terminal)</span>
 <span class="k">curl</span> http://localhost:11434/api/chat -d <span class="s">'{"model":"orcarouter/Qwen3.8-27B-Uncensored","messages":[{"role":"user","content":"hi"}],"stream":false}'</span></pre>
-    <p>Want to set this up for access from your phone without exposing anything to the internet, and compare a standard model with an uncensored one? The related guide walks you through the whole process: <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">Private AI at 3 levels</a>.</p>
+    <p>Want to set this up for access from your phone without exposing anything to the internet, and compare a standard model with an uncensored one? The related guide walks you through the whole process: <a href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/" target="_blank" rel="noopener">Private AI at 3 levels</a>.</p>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -397,8 +398,8 @@ print(r.choices[0].message.content)</pre>
   <h2>Keep exploring</h2>
   <p class="sub">Two guides that complete this one.</p>
   <div class="grid g2">
-    <div class="card"><h3><svg width="22" height="22"><use href="#i-home"/></svg><a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">Private AI at 3 levels</a></h3><p>Set up local, standard, and uncensored AI, and securely access it from anywhere.</p></div>
-    <div class="card"><h3><svg width="22" height="22"><use href="#i-eye"/></svg><a href="https://linnoff88-dev.github.io/arckhe-/guia/en/" target="_blank" rel="noopener">Defensive uncensored AI</a></h3><p>A toolkit for connecting an abliterated model and using it to secure your own systems, always within an authorized scope.</p></div>
+    <div class="card"><h3><svg width="22" height="22"><use href="#i-home"/></svg><a href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/" target="_blank" rel="noopener">Private AI at 3 levels</a></h3><p>Set up local, standard, and uncensored AI, and securely access it from anywhere.</p></div>
+    <div class="card"><h3><svg width="22" height="22"><use href="#i-eye"/></svg><a href="https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/" target="_blank" rel="noopener">Defensive uncensored AI</a></h3><p>A toolkit for connecting an abliterated model and using it to secure your own systems, always within an authorized scope.</p></div>
   </div>
   <h3 style="margin:34px 0 8px;font-size:1rem">Technical references</h3>
   <ul class="refs">
@@ -412,7 +413,7 @@ print(r.choices[0].message.content)</pre>
   <div class="wrap">
     <div class="pill">Venice</div><div class="pill">abliteration.ai</div><div class="pill">OpenRouter</div><div class="pill">Featherless</div><div class="pill">RunPod</div><div class="pill">Ollama</div><div class="pill">Hugging Face</div>
     <p style="margin-top:18px">provedores-semcensura · open ARCKHÉ content, checked on Nov 9, 2026 ·
-      <a href="https://github.com/linnoff88-dev/provedores-semcensura">linnoff88-dev/provedores-semcensura</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-provedores-semcensura">linnoff88-dev/provedores-semcensura</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
