@@ -43,4 +43,4 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 `claude -p` / agente
 
 ---
 
-Contenido abierto de [ARCKHÉ AI](https://ARCKHÉ AI). Úsalo con responsabilidad: quitar el bloqueo del modelo no elimina la ley.
+Contenido abierto de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Úsalo con responsabilidad: quitar el bloqueo del modelo no elimina la ley.

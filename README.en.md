@@ -43,4 +43,4 @@ Legend: 🧠 session with Nei · ⚙️ script · 🤖 `claude -p` / agent
 
 ---
 
-Open content from [ARCKHÉ AI](https://ARCKHÉ AI). Use responsibly: removing a model’s guardrails doesn’t remove the law.
+Open content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Use responsibly: removing a model’s guardrails doesn’t remove the law.
