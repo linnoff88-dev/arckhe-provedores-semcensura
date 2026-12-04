@@ -1,6 +1,6 @@
 # provedores-semcensura
 
-[![Uncensored AI: where to use it, what it costs, and what to check](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/)
+[![Uncensored AI: where to use it, what it costs, and what to check](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

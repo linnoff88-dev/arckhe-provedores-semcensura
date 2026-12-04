@@ -1,6 +1,6 @@
 # provedores-semcensura
 
-[![IA sin censura: dónde usarla, cuánto cuesta y qué revisar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/)
+[![IA sin censura: dónde usarla, cuánto cuesta y qué revisar](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/)](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
