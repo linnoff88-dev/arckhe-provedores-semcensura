@@ -43,4 +43,4 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script · 🤖 `claude -p` / agente
 
 ---
 
-Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-provedores-semcensura). Use com responsabilidade: tirar a trava do modelo não tira a lei.
+Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-provedores-semcensura/). Use com responsabilidade: tirar a trava do modelo não tira a lei.
